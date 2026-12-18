@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Моя Біблія — 365 днів",
+  "short_name": "Моя Біблія",
+  "description": "Особистий план читання Біблії на 365 днів",
+  "lang": "uk",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f3ed",
+  "theme_color": "#183b35",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
