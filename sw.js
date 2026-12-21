@@ -1,4 +1,4 @@
-const CACHE = 'moja-bibliia-365-v7-blue-christmas-reflections';
+const CACHE = 'moja-bibliia-365-v8-blue-christmas-snowflakes';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS.map(url => new Request(url, {cache: "reload"})))).then(() => self.skipWaiting()));
